@@ -1,9 +1,9 @@
 dataset,timestamp,status,n_rows,message
-inflow,2026-12-02 14:40:51,success,52,NA
-consumption,2026-12-02 14:40:52,success,21,NA
-daily_mean,2026-12-02 14:40:55,success,13149,NA
-groundwater,2026-12-02 14:42:12,success,472,NA
-stream_temp,2026-12-02 14:42:12,success,20217,NA
-station_metadata,2026-12-02 14:42:12,success,28,NA
-stream_temp_master,2026-12-02 14:42:14,success,75923,NA
-stream_summer,2026-12-02 14:42:14,success,220,NA
+inflow,2026-12-03 19:07:56,success,52,NA
+consumption,2026-12-03 19:07:56,success,21,NA
+daily_mean,2026-12-03 19:07:59,success,13149,NA
+groundwater,2026-12-03 19:08:50,failure,NA,no lines available in input
+stream_temp,2026-12-03 19:08:51,success,20245,NA
+station_metadata,2026-12-03 19:08:51,success,28,NA
+stream_temp_master,2026-12-03 19:08:53,success,75950,NA
+stream_summer,2026-12-03 19:08:54,success,220,NA
