@@ -1937,7 +1937,7 @@
         "Author": "Jeroen Ooms [aut, cre] (<https://orcid.org/0000-0002-4035-0289>),\n  Duncan Temple Lang [ctb],\n  Lloyd Hilaiel [cph] (author of bundled libyajl)",
         "Repository": "CRAN",
         "Date/Publication": "2025-03-27 06:40:02 UTC",
-        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-07-11 01:46:03 UTC; windows",
+        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-08-30 16:54:46 UTC; windows",
         "Archs": "x64",
         "RemoteType": "standard",
         "RemotePkgRef": "jsonlite",
@@ -2277,7 +2277,7 @@
         "Author": "Vitalie Spinu [aut, cre],\n  Garrett Grolemund [aut],\n  Hadley Wickham [aut],\n  Davis Vaughan [ctb],\n  Ian Lyttle [ctb],\n  Imanuel Costigan [ctb],\n  Jason Law [ctb],\n  Doug Mitarotonda [ctb],\n  Joseph Larmarange [ctb],\n  Jonathan Boiser [ctb],\n  Chel Hee Lee [ctb]",
         "Repository": "CRAN",
         "Date/Publication": "2026-02-04 09:00:02 UTC",
-        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-07-14 01:58:30 UTC; windows",
+        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-10-26 05:56:58 UTC; windows",
         "Archs": "x64",
         "RemoteType": "standard",
         "RemotePkgRef": "lubridate",
@@ -2554,31 +2554,31 @@
       "description": {
         "Package": "plotly",
         "Title": "Create Interactive Web Graphics via 'plotly.js'",
-        "Version": "4.12.0",
+        "Version": "4.12.1",
         "Authors@R": "c(person(\"Carson\", \"Sievert\", role = c(\"aut\", \"cre\"),\n    email = \"cpsievert1@gmail.com\", comment = c(ORCID = \"0000-0002-4958-2844\")),\n    person(\"Chris\", \"Parmer\", role = \"aut\",\n    email = \"chris@plot.ly\"),\n    person(\"Toby\", \"Hocking\", role = \"aut\",\n    email = \"tdhock5@gmail.com\"),\n    person(\"Scott\", \"Chamberlain\", role = \"aut\",\n    email = \"myrmecocystus@gmail.com\"),\n    person(\"Karthik\", \"Ram\", role = \"aut\",\n    email = \"karthik.ram@gmail.com\"),\n    person(\"Marianne\", \"Corvellec\", role = \"aut\",\n    email = \"marianne.corvellec@igdore.org\", comment = c(ORCID = \"0000-0002-1994-3581\")),\n    person(\"Pedro\", \"Despouy\", role = \"aut\",\n    email = \"pedro@plot.ly\"),\n    person(\"Salim\", \"Brüggemann\", role = \"ctb\",\n    email = \"salim-b@pm.me\", comment = c(ORCID = \"0000-0002-5329-5987\")),\n    person(\"Plotly Technologies Inc.\", role = \"cph\"))",
         "License": "MIT + file LICENSE",
         "Description": "Create interactive web graphics from 'ggplot2' graphs and/or a custom interface to the (MIT-licensed) JavaScript library 'plotly.js' inspired by the grammar of graphics.",
         "URL": "https://plotly-r.com, https://github.com/plotly/plotly.R,\nhttps://plotly.com/r/",
         "BugReports": "https://github.com/plotly/plotly.R/issues",
         "Depends": "R (>= 3.5.0), ggplot2 (>= 3.0.0)",
-        "Imports": "tools, scales, httr (>= 1.3.0), jsonlite (>= 1.6), magrittr,\ndigest, viridisLite, base64enc, htmltools (>= 0.3.6),\nhtmlwidgets (>= 1.5.2.9001), tidyr (>= 1.0.0), RColorBrewer,\ndplyr, vctrs, tibble, lazyeval (>= 0.2.0), rlang (>= 1.0.0),\ncrosstalk, purrr, data.table, promises",
+        "Imports": "tools, scales, httr (>= 1.3.0), jsonlite (>= 1.6), magrittr,\ndigest, viridisLite, base64enc, htmltools (>= 0.3.6),\nhtmlwidgets (>= 1.5.2.9001), tidyr (>= 1.0.0), RColorBrewer,\ndplyr, vctrs, tibble, rlang (>= 1.0.0), crosstalk, purrr,\ndata.table, promises",
         "Suggests": "MASS, maps, hexbin, ggthemes, GGally, ggalluvial, testthat,\nknitr, shiny (>= 1.1.0), shinytest2, curl, rmarkdown, Cairo,\nbroom, webshot, listviewer, dendextend, sf, png, IRdisplay,\nprocessx, plotlyGeoAssets, forcats, withr, palmerpenguins,\nrversions, reticulate, rsvg, ggridges",
         "LazyData": "true",
         "RoxygenNote": "7.3.3",
         "Encoding": "UTF-8",
         "Config/Needs/check": "tidyverse/ggplot2, ggobi/GGally, rcmdcheck,\ndevtools, reshape2, s2",
         "NeedsCompilation": "no",
-        "Packaged": "2026-01-24 00:53:27 UTC; cpsievert",
+        "Packaged": "2026-07-21 23:17:16 UTC; cpsievert",
         "Author": "Carson Sievert [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-4958-2844>),\n  Chris Parmer [aut],\n  Toby Hocking [aut],\n  Scott Chamberlain [aut],\n  Karthik Ram [aut],\n  Marianne Corvellec [aut] (ORCID:\n    <https://orcid.org/0000-0002-1994-3581>),\n  Pedro Despouy [aut],\n  Salim Brüggemann [ctb] (ORCID: <https://orcid.org/0000-0002-5329-5987>),\n  Plotly Technologies Inc. [cph]",
         "Maintainer": "Carson Sievert <cpsievert1@gmail.com>",
         "Repository": "CRAN",
-        "Date/Publication": "2026-01-24 07:50:02 UTC",
-        "Built": "R 4.6.1; ; 2026-07-04 03:47:58 UTC; windows",
+        "Date/Publication": "2026-07-22 06:10:02 UTC",
+        "Built": "R 4.6.1; ; 2026-10-11 04:01:09 UTC; windows",
         "RemoteType": "standard",
         "RemotePkgRef": "plotly",
         "RemoteRef": "plotly",
         "RemoteRepos": "https://cran.rstudio.com",
-        "RemoteSha.Version": "4.12.0"
+        "RemoteSha.Version": "4.12.1"
       }
     },
     "png": {
@@ -2841,7 +2841,7 @@
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2026-04-10 17:00:09 UTC",
-        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-07-11 03:23:17 UTC; windows",
+        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-10-21 02:52:38 UTC; windows",
         "Archs": "x64",
         "RemoteType": "standard",
         "RemotePkgRef": "purrr",
@@ -2985,6 +2985,44 @@
         "RemoteRef": "readr",
         "RemoteRepos": "https://cran.rstudio.com",
         "RemoteSha.Version": "2.2.0"
+      }
+    },
+    "readxl": {
+      "Source": "CRAN",
+      "Repository": "https://cran.rstudio.com",
+      "description": {
+        "Package": "readxl",
+        "Title": "Read Excel Files",
+        "Version": "1.6.0",
+        "Authors@R": "c(\n    person(\"Hadley\", \"Wickham\", , \"hadley@posit.co\", role = \"aut\",\n           comment = c(ORCID = \"0000-0003-4757-117X\")),\n    person(\"Jennifer\", \"Bryan\", , \"jenny@posit.co\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0002-6983-2759\")),\n    person(\"Posit, PBC\", role = c(\"cph\", \"fnd\"),\n           comment = \"Copyright holder of all R code and all C/C++ code without explicit copyright attribution\"),\n    person(\"Marcin\", \"Kalicinski\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included RapidXML code\"),\n    person(\"Komarov Valery\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"Christophe Leitienne\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"Bob Colbert\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"David Hoerl\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"Evan Miller\", role = c(\"ctb\", \"cph\"),\n           comment = \"Author of included libxls code\"),\n    person(\"kokke\", role = \"ctb\",\n           comment = \"Author of included tiny-AES-c code\")\n  )",
+        "Description": "Import excel files into R. Supports '.xls' via the embedded\n    'libxls' C library <https://github.com/libxls/libxls> and '.xlsx' via\n    the embedded 'RapidXML' C++ library\n    <https://rapidxml.sourceforge.net/>.  Works on Windows, Mac and Linux\n    without external dependencies. Reading of password-encrypted '.xlsx'\n    files is supported via the embedded 'tiny-AES-c' C library\n    <https://github.com/kokke/tiny-AES-c>.",
+        "License": "MIT + file LICENSE",
+        "URL": "https://readxl.tidyverse.org, https://github.com/tidyverse/readxl",
+        "BugReports": "https://github.com/tidyverse/readxl/issues",
+        "Depends": "R (>= 4.2)",
+        "Imports": "cellranger, cli, rlang, tibble (>= 2.0.1), utils",
+        "Suggests": "askpass, covr, knitr, rmarkdown, testthat (>= 3.1.6), withr",
+        "LinkingTo": "cpp11 (>= 0.5.5), progress",
+        "VignetteBuilder": "knitr",
+        "Config/build/compilation-database": "true",
+        "Config/Needs/website": "tidyverse/tidytemplate, tidyverse",
+        "Config/roxygen2/version": "8.1.0",
+        "Config/testthat/edition": "3",
+        "Encoding": "UTF-8",
+        "Note": "libxls v1.6.4 34c7cc6; tiny-AES-c 2385675",
+        "NeedsCompilation": "yes",
+        "Packaged": "2026-10-16 22:54:36 UTC; jenny",
+        "Author": "Hadley Wickham [aut] (ORCID: <https://orcid.org/0000-0003-4757-117X>),\n  Jennifer Bryan [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-6983-2759>),\n  Posit, PBC [cph, fnd] (Copyright holder of all R code and all C/C++\n    code without explicit copyright attribution),\n  Marcin Kalicinski [ctb, cph] (Author of included RapidXML code),\n  Komarov Valery [ctb, cph] (Author of included libxls code),\n  Christophe Leitienne [ctb, cph] (Author of included libxls code),\n  Bob Colbert [ctb, cph] (Author of included libxls code),\n  David Hoerl [ctb, cph] (Author of included libxls code),\n  Evan Miller [ctb, cph] (Author of included libxls code),\n  kokke [ctb] (Author of included tiny-AES-c code)",
+        "Maintainer": "Jennifer Bryan <jenny@posit.co>",
+        "Repository": "CRAN",
+        "Date/Publication": "2026-10-17 07:20:02 UTC",
+        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-10-17 23:51:57 UTC; windows",
+        "Archs": "x64",
+        "RemoteType": "standard",
+        "RemotePkgRef": "readxl",
+        "RemoteRef": "readxl",
+        "RemoteRepos": "https://cran.rstudio.com",
+        "RemoteSha.Version": "1.6.0"
       }
     },
     "rematch": {
@@ -3285,7 +3323,7 @@
         "Maintainer": "Thomas Lin Pedersen <thomas.pedersen@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2025-04-24 11:00:02 UTC",
-        "Built": "R 4.6.1; ; 2026-07-11 03:01:30 UTC; windows",
+        "Built": "R 4.6.1; ; 2026-09-29 13:33:36 UTC; windows",
         "RemoteType": "standard",
         "RemotePkgRef": "scales",
         "RemoteRef": "scales",
@@ -3424,7 +3462,7 @@
         "Maintainer": "Carson Sievert <carson@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2026-06-21 14:10:08 UTC",
-        "Built": "R 4.6.1; ; 2026-07-11 03:44:33 UTC; windows",
+        "Built": "R 4.6.1; ; 2026-08-23 02:51:26 UTC; windows",
         "RemoteType": "standard",
         "RemotePkgRef": "shiny",
         "RemoteRef": "shiny",
@@ -3454,7 +3492,7 @@
         "Maintainer": "Winston Chang <winston@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2025-04-21 21:30:02 UTC",
-        "Built": "R 4.6.1; ; 2026-07-16 03:00:28 UTC; windows",
+        "Built": "R 4.6.1; ; 2026-08-23 02:53:18 UTC; windows",
         "RemoteType": "standard",
         "RemotePkgRef": "shinydashboard",
         "RemoteRef": "shinydashboard",
@@ -3584,7 +3622,7 @@
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2025-11-04 14:00:02 UTC",
-        "Built": "R 4.6.1; ; 2026-07-11 03:23:17 UTC; windows",
+        "Built": "R 4.6.1; ; 2026-10-14 03:01:57 UTC; windows",
         "RemoteType": "standard",
         "RemotePkgRef": "stringr",
         "RemoteRef": "stringr",
@@ -3631,10 +3669,10 @@
         "Package": "terra",
         "Type": "Package",
         "Title": "Spatial Data Analysis",
-        "Version": "1.9-34",
-        "Date": "2026-06-18",
+        "Version": "1.9-27",
+        "Date": "2026-05-09",
         "Depends": "R (>= 3.5.0), methods",
-        "Suggests": "parallel, tinytest, ncdf4, sf (>= 0.9-8), igraph, deldir,\nXML, leaflet (>= 2.2.1), htmlwidgets, future, future.apply",
+        "Suggests": "parallel, tinytest, ncdf4, sf (>= 0.9-8), deldir, XML,\nleaflet (>= 2.2.1), htmlwidgets, future, future.apply",
         "LinkingTo": "Rcpp",
         "Imports": "Rcpp (>= 1.0-10)",
         "SystemRequirements": "C++17, GDAL (>= 2.2.3), GEOS (>= 3.4.0), PROJ (>=\n4.9.3), TBB, sqlite3",
@@ -3648,17 +3686,12 @@
         "LazyLoad": "yes",
         "Authors@R": "c(\n\tperson(\"Robert J.\", \"Hijmans\", role=c(\"cre\", \"aut\"),  \n\t\t\temail=\"r.hijmans@gmail.com\", comment=c(ORCID=\"0000-0001-5872-2872\")),\t\t\t\n    person(\"Andrew\", \"Brown\", role=\"aut\", comment=c(ORCID=\"0000-0002-4565-533X\")),\n    person(\"Márcia\", \"Barbosa\", role=\"aut\", comment=c(ORCID=\"0000-0001-8972-7713\")),\n    person(\"Krzysztof\", \"Dyba\", role=\"ctb\", comment=c(ORCID=\"0000-0002-8614-3816\")),\n    person(\"Roger\", \"Bivand\", role=\"ctb\", comment=c(ORCID=\"0000-0003-2392-6140\")),\n    person(\"Michael\", \"Chirico\", role=\"ctb\", comment=c(ORCID=\"0000-0003-0787-087X\")),\n    person(\"Emanuele\", \"Cordano\", role=\"ctb\",comment=c(ORCID=\"0000-0002-3508-5898\")),\n    person(\"Edzer\", \"Pebesma\", role=\"ctb\", comment=c(ORCID=\"0000-0001-8049-7069\")),\n    person(\"Barry\", \"Rowlingson\", role=\"ctb\", comment=c(ORCID=\"0000-0002-8586-6625\")),\n    person(\"Michael D.\", \"Sumner\", role=\"ctb\", comment=c(ORCID=\"0000-0002-2471-7511\")))",
         "NeedsCompilation": "yes",
-        "Packaged": "2026-06-19 03:43:47 UTC; rhijm",
+        "Packaged": "2026-05-09 12:25:47 UTC; rhijm",
         "Author": "Robert J. Hijmans [cre, aut] (ORCID:\n    <https://orcid.org/0000-0001-5872-2872>),\n  Andrew Brown [aut] (ORCID: <https://orcid.org/0000-0002-4565-533X>),\n  Márcia Barbosa [aut] (ORCID: <https://orcid.org/0000-0001-8972-7713>),\n  Krzysztof Dyba [ctb] (ORCID: <https://orcid.org/0000-0002-8614-3816>),\n  Roger Bivand [ctb] (ORCID: <https://orcid.org/0000-0003-2392-6140>),\n  Michael Chirico [ctb] (ORCID: <https://orcid.org/0000-0003-0787-087X>),\n  Emanuele Cordano [ctb] (ORCID: <https://orcid.org/0000-0002-3508-5898>),\n  Edzer Pebesma [ctb] (ORCID: <https://orcid.org/0000-0001-8049-7069>),\n  Barry Rowlingson [ctb] (ORCID: <https://orcid.org/0000-0002-8586-6625>),\n  Michael D. Sumner [ctb] (ORCID:\n    <https://orcid.org/0000-0002-2471-7511>)",
         "Repository": "CRAN",
-        "Date/Publication": "2026-06-19 15:10:02 UTC",
-        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-08-07 01:37:47 UTC; windows",
-        "Archs": "x64",
-        "RemoteType": "standard",
-        "RemotePkgRef": "terra",
-        "RemoteRef": "terra",
-        "RemoteRepos": "https://cran.rstudio.com",
-        "RemoteSha.Version": "1.9-34"
+        "Date/Publication": "2026-05-10 05:10:02 UTC",
+        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-12-04 16:41:11 UTC; windows",
+        "Archs": "x64"
       }
     },
     "tibble": {
@@ -3731,7 +3764,7 @@
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "CRAN",
         "Date/Publication": "2025-12-19 09:20:02 UTC",
-        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-07-14 03:41:22 UTC; windows",
+        "Built": "R 4.6.1; x86_64-w64-mingw32; 2026-09-02 04:18:17 UTC; windows",
         "Archs": "x64",
         "RemoteType": "standard",
         "RemotePkgRef": "tidyr",
@@ -4358,47 +4391,44 @@
     }
   },
   "files": {
-    "api.R": {
-      "checksum": "a35b88567c3d3295d0fd1dd10653bde7"
+    ".github/workflows/refresh_data.yml": {
+      "checksum": "ec4d3b7be6f5d477d4b85501dea0b0cc"
+    },
+    ".Renviron": {
+      "checksum": "366325799395c37a2b4d1bc6923e1e66"
     },
     "app.R": {
       "checksum": "a1746285bbbbee90d50611352ce61f7a"
     },
-    "data/Active Groundwater Observation Wells.csv": {
-      "checksum": "abc0de6a937c677a29fe07c78c90e122"
+    "data/bc_boundary.geojson": {
+      "checksum": "c2c6d2b7e9b3d227d360b65d353ba546"
     },
-    "data/cache/df_daily_mean.csv": {
-      "checksum": "11d0b318a59c8fafb49c4496d0af876e"
-    },
-    "data/cache/df_drought.rds": {
-      "checksum": "eba1a00811a59d98a13bd5c9325db0c9"
-    },
-    "data/cache/df_drought_hist.csv": {
-      "checksum": "7cc4a36b4b421409be93ac881807a739"
-    },
-    "data/cache/df_final.csv": {
-      "checksum": "4cf1b27f095269314c29f43a4f7b7ec2"
-    },
-    "data/cache/df_inflow.csv": {
-      "checksum": "3b4fd9a8817f8d824a5d0c264aea7773"
-    },
-    "data/cache/df_kelowna.csv": {
-      "checksum": "12cd03ff4eb8a7a82c5e6726b92f8b6b"
-    },
-    "data/cache/df_stream_temp.csv": {
-      "checksum": "6b37d45b629586cac38ef3525de1c83f"
-    },
-    "data/cache/df2.csv": {
+    "data/cache/consumption.csv": {
       "checksum": "7f73690a178b2f222b0a0d26e5f927e1"
     },
+    "data/cache/daily_mean.csv": {
+      "checksum": "e41dab8e7060fc075588a61c160c1a57"
+    },
+    "data/cache/groundwater.csv": {
+      "checksum": "7dd795d6dc3458c5356d7978eaf02aeb"
+    },
+    "data/cache/inflow.csv": {
+      "checksum": "b758f4c5dfa6f22f0c9ded2b49b79ae2"
+    },
     "data/cache/refresh_log.csv": {
-      "checksum": "71584ac3dcdc8e4eb7faedb0171b1bc1"
+      "checksum": "5e3f77cf296aa5a12204e456f095c02d"
     },
-    "data/Inactive Groundwater Observation Wells.csv": {
-      "checksum": "30fbe8ea4b4186be5b2f9a9493b6aaf1"
+    "data/cache/station_metadata.csv": {
+      "checksum": "6b2b48675c74b9eb4cf9008c0de58016"
     },
-    "data/OBWB_Inflows.csv": {
-      "checksum": "f038e3e922ca1fed9733144718066332"
+    "data/cache/stream_summer.csv": {
+      "checksum": "0d4d2cd77a4671f7e799647e2343b3e1"
+    },
+    "data/cache/stream_temp.csv": {
+      "checksum": "c222b72a199bf1a33181df8c904783c8"
+    },
+    "data/cache/stream_temp_master.csv": {
+      "checksum": "721d65a9653478e76db416500b3156bf"
     },
     "data/rivers.dbf": {
       "checksum": "4efa9c48ddbe375ac2315247ee6a1604"
@@ -4409,50 +4439,29 @@
     "data/rivers.shx": {
       "checksum": "196bc35446e84cf4a32d06f1ff59c33d"
     },
-    "data/streamtemp/data_dictionary.md": {
-      "checksum": "1e1b5b3f22e548424460f44b435e1298"
-    },
-    "data/streamtemp/LICENSE.md": {
-      "checksum": "1c4e69874ba0b42bee3ae9e9e1f994b7"
-    },
-    "data/streamtemp/oktemp_latest.zip": {
-      "checksum": "9e02aff55ed222d1b7b1e59df8d7222d"
-    },
-    "data/streamtemp/README.md": {
-      "checksum": "63b900efd339e83bffd8f0e17834a941"
-    },
-    "data/streamtemp/refresh_log.csv": {
-      "checksum": "75d28cba7072fe72e7fa12ad5b39c157"
-    },
-    "data/streamtemp/snapshot.csv": {
-      "checksum": "0640c8fcf9f9cf3e366b29caa1cb0550"
-    },
-    "data/streamtemp/station_metadata.csv": {
-      "checksum": "238411ae2384c44b5b9e885d905f3307"
-    },
-    "data/streamtemp/stream_temperature_daily.csv": {
-      "checksum": "17e493fe8af078b6a64edcbde6a57fe2"
+    "data/thompson_okanagan_boundary.geojson": {
+      "checksum": "58144c25c8faf0c2349ee98a58095d92"
     },
     "data/well locations.csv": {
-      "checksum": "7a01ef2e6d61b3e45c2dd1b8d464741a"
-    },
-    "data/well locations2.csv": {
-      "checksum": "be5ab1b649ebada7b298548bfc97342d"
+      "checksum": "4fb200c1962eb6c9ef30b1fb6e585d5d"
     },
     "data_refresh.R": {
-      "checksum": "4f79df3194e43265be03b557f5a9ba86"
+      "checksum": "2a5b88626c5e7727d65e912b5af04142"
     },
     "global.R": {
-      "checksum": "b4451e4a379ce985a2dee350cb9202ba"
+      "checksum": "544ac4c8a1a0d090964a2a703608c6c9"
     },
     "R/data_helpers.R": {
-      "checksum": "738010801c9c5967e456950729d27419"
+      "checksum": "e101c0ba3059e34f516abf1568f4fad2"
+    },
+    "README.md": {
+      "checksum": "5534abd0c635cc669c4af1faa6a39394"
     },
     "server.R": {
-      "checksum": "451f57c1b34728620f0d84da30605c7e"
+      "checksum": "1bd7621faa61dbc1567a75d4c22b2dd5"
     },
     "ui.R": {
-      "checksum": "2c5276edb191ac34ab3b7484d2471cdf"
+      "checksum": "2872aa849e603d1ef720bd9efc536d68"
     },
     "www/banner.png": {
       "checksum": "e5db97b9367ddc6a324ac67d0ba50e17"
