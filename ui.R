@@ -119,6 +119,17 @@ ui <- dashboardPage(
   ),
     
   dashboardBody(
+    tags$style(HTML("
+          @media (min-width: 601px) and (max-width: 1100px) {
+            .tablet .col-sm-4 {
+              width: 100% !important;
+              max-width: 100% !important;}
+              
+            .tablet .col-sm-3 {
+              width: 100% !important;
+              max-width: 100% !important;}
+          }")),
+    
     use_theme(TOTA_theme),
     
     tabItems(
@@ -274,10 +285,13 @@ ui <- dashboardPage(
             style = "font-size: 18px;"
           ),
           
-          valueBoxOutput("MaxLevel", width = 3),
-          valueBoxOutput("MinLevel", width = 3),
-          valueBoxOutput("YoYMinLevel", width = 3),
-          valueBoxOutput("InflowValueBox", width = 3),
+          div(
+            class = "tablet",
+            valueBoxOutput("MaxLevel", width = 3),
+            valueBoxOutput("MinLevel", width = 3),
+            valueBoxOutput("YoYMinLevel", width = 3),
+            valueBoxOutput("InflowValueBox", width = 3)
+          ),
 
           box(
             title = paste0("Weekly Net Inflow to Okanagan Lake: Current Water Year ", format(min(df_inflow$`Week ending`), "%Y"), "/", format(max(df_inflow$`Week ending`), "%Y")),
@@ -414,9 +428,12 @@ ui <- dashboardPage(
             subtitle = "Data Updated Manually by TOTA."
           ),
           
-          valueBoxOutput("TotalVol", width = 4),
-          valueBoxOutput("TopProvider", width = 4),
-          valueBoxOutput("TopSource", width = 4),
+          div(
+            class = "tablet",
+            valueBoxOutput("TotalVol", width = 4),
+            valueBoxOutput("TopProvider", width = 4),
+            valueBoxOutput("TopSource", width = 4)
+          ),
           
           box(
             title = "Compare Providers",
@@ -642,9 +659,12 @@ ui <- dashboardPage(
             subtitle = "Updated by Water Survey of Canada."
           ),
           
-          valueBoxOutput("numStations", width = 4),
-          valueBoxOutput("highestTemp", width = 4),
-          valueBoxOutput("over19", width = 4),
+          div(
+            class = "tablet",
+            valueBoxOutput("numStations", width = 4),
+            valueBoxOutput("highestTemp", width = 4),
+            valueBoxOutput("over19", width = 4)
+          ),
           
           uiOutput("StreamLinePlotBox", height = 500),
           
