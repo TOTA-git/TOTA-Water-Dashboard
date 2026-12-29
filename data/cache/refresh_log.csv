@@ -1,9 +1,9 @@
 dataset,timestamp,status,n_rows,message
-inflow,2026-12-27 21:38:35,failure,NA,Data table tab was activated but no <table> was found inside it.
-consumption,2026-12-27 21:38:36,success,21,NA
-daily_mean,2026-12-27 21:38:37,success,13149,NA
-groundwater,2026-12-27 21:39:04,success,472,NA
-stream_temp,2026-12-27 21:39:05,success,20917,NA
-station_metadata,2026-12-27 21:39:05,success,28,NA
-stream_temp_master,2026-12-27 21:39:07,success,76596,NA
-stream_summer,2026-12-27 21:39:08,success,220,NA
+inflow,2026-12-29 01:18:38,success,52,NA
+consumption,2026-12-29 01:18:38,success,21,NA
+daily_mean,2026-12-29 01:18:40,success,13149,NA
+groundwater,2026-12-29 01:19:13,success,413,NA
+stream_temp,2026-12-29 01:19:14,success,20946,NA
+station_metadata,2026-12-29 01:19:14,success,28,NA
+stream_temp_master,2026-12-29 01:19:15,success,76624,NA
+stream_summer,2026-12-29 01:19:16,success,220,NA
